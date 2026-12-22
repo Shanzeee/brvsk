@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0c1212">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="Kacper Barwiński — Backend Developer working with Kotlin, Java, AWS and Terraform.">
   <title>Kacper Barwiński — Backend Developer | BRVSK</title>
   <link rel="canonical" href="https://brvsk.pl/cv/">
@@ -16,78 +16,116 @@
   <meta property="og:description" content="Experience, skills and selected projects. Download my CV as a PDF.">
   <meta property="og:image" content="https://brvsk.pl/assets/cv.png">
   <meta property="og:image:alt" content="Kacper Barwiński — Backend Developer, Kraków, Poland">
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      if (localStorage.getItem('brvsk-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/site.js" defer></script>
   <style>
-    :root{--bg:#0c1212;--surface:#121a19;--ink:#ebf1ed;--soft:#b8c3bd;--muted:#8b9a94;--border:#283633;--accent:#a3e78d}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
-    a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
-    .container{max-width:1040px;margin:0 auto;padding:0 32px}.top{border-bottom:1px solid var(--border)}.top-inner{min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:-.04em;font-size:21px}.brand span{color:var(--accent)}
-    nav{display:flex;gap:27px;color:var(--soft);font-size:13px}nav a{white-space:nowrap}.hero{padding:100px 0 80px;border-bottom:1px solid var(--border)}.label{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:12px;letter-spacing:.07em;color:var(--accent);text-transform:uppercase}
-    h1{font-size:clamp(44px,6vw,74px);line-height:1.06;letter-spacing:-.065em;font-weight:730;margin:20px 0 13px}.role{font-size:clamp(20px,2.5vw,27px);color:var(--soft);letter-spacing:-.03em;margin:0}.description{font-size:16px;color:var(--soft);max-width:680px;line-height:1.85;margin:28px 0 26px}.meta{display:flex;flex-wrap:wrap;gap:14px 26px;font-size:13px;color:var(--muted)}.meta b{color:var(--ink);font-weight:500}
-    main section{padding:50px 0;border-bottom:1px solid var(--border)}.section-head{display:grid;grid-template-columns:230px 1fr;gap:28px}.section-head>h2{font-size:13px;font-weight:600;color:var(--accent);letter-spacing:.04em;margin:3px 0 0;text-transform:uppercase}.section-content h3{font-size:20px;font-weight:650;letter-spacing:-.035em;line-height:1.4;margin:0}.detail{font-size:13px;color:var(--muted);margin-top:5px}.section-content p{margin:14px 0 0;color:var(--soft);font-size:14px;line-height:1.8}
-    .entry+.entry{margin-top:34px;padding-top:34px;border-top:1px solid #23302e}.work{display:flex;justify-content:space-between;gap:14px}.when{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:12px;color:var(--muted);padding-top:3px;white-space:nowrap}ul{padding:0 0 0 19px;margin:17px 0 0;color:var(--soft);font-size:14px}li{margin:9px 0;padding-left:4px}li::marker{color:var(--accent)}
-    .columns{display:grid;grid-template-columns:1fr 1fr;gap:34px}.tech-group{margin:0 0 24px}.tech-group h3{font-size:13px;color:var(--muted);font-weight:500;margin-bottom:9px;letter-spacing:0}.tech-group p{margin:0;color:var(--ink);font-size:14px;line-height:1.85}.project{padding:0 0 24px;margin-bottom:24px;border-bottom:1px solid #23302e}.project:last-child{border:0;margin-bottom:0;padding-bottom:0}.project h3{font-size:18px}.project a,.contact a{color:var(--accent);font-size:13px}.contact{display:flex;flex-wrap:wrap;gap:12px 27px;margin-top:18px}.contact a{font-size:14px}
-    footer{padding:30px 0 50px;font-size:12px;color:var(--muted)}footer .container{display:flex;justify-content:space-between}@media(max-width:730px){.container{padding:0 22px}.top-inner{min-height:72px}.top nav{gap:14px;font-size:12px}.top nav a:first-child{display:none}.hero{padding:70px 0 65px}.section-head{grid-template-columns:1fr;gap:17px}main section{padding:37px 0}.columns{grid-template-columns:1fr;gap:0}.work{display:block}.when{display:block;padding:3px 0 0}.description{font-size:15px}.meta{gap:10px 20px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-    .download{display:inline-block;margin-top:24px;color:var(--accent);border:1px solid currentColor;border-radius:6px;padding:10px 16px;font-weight:600;font-size:14px}
-    .download:hover{background:var(--accent);color:var(--bg)}
-    .project a,.contact a,nav a,footer a{display:inline-block;min-height:26px}
-    @media(max-width:730px){
-      .top-inner{align-items:flex-start;flex-direction:column;justify-content:center;gap:8px;padding-block:12px}
-      .top nav{flex-wrap:wrap;gap:4px 16px}
-      .top nav a:first-child{display:inline-block}
-      .hero{padding-block:50px}
-      h1{font-size:clamp(34px,8.5vw,48px)}
-      .columns{grid-template-columns:1fr;gap:4px}
-      footer .container{flex-wrap:wrap;gap:12px 24px}
+    .intro { padding-block: clamp(32px, 4vw, 56px) clamp(48px, 5vw, 76px) }
+    .intro .eyebrow { font-size: 13px; letter-spacing: .14em; margin-bottom: 16px }
+    .role { font-weight: 700 }
+    .description { max-width: 720px; margin: 20px auto; font-size: 17px; text-wrap: balance }
+    .meta, .contact { display: flex; flex-wrap: wrap; gap: 8px 26px }
+    .meta { justify-content: center; font-size: 14px }
+    .download { margin-top: 28px }
+    .section-head { display: grid; grid-template-columns: 28% minmax(0, 1fr); gap: 5%; border-top: 1px solid var(--line); padding-block: clamp(40px, 4.5vw, 68px) }
+    .section-head h2 { font-size: clamp(24px, 2.2vw, 32px); text-wrap: initial }
+    .section-head h2 span { display: block; margin-bottom: 8px }
+    .work { display: flex; justify-content: space-between; gap: 12px 24px; align-items: baseline }
+    .work h3 { line-height: 1.35 }
+    .detail, .when { font-size: 14px; margin-top: 5px }
+    .when { color: var(--blue); font-weight: 700; white-space: nowrap }
+    .section-content p { margin-top: 12px }
+    ul { padding-left: 20px; margin-top: 18px }
+    li { padding-left: 4px }
+    li + li { margin-top: 6px }
+    li::marker { color: var(--blue) }
+    .entry + .entry, .project + .project { padding-top: 30px; margin-top: 30px; border-top: 1px solid var(--line) }
+    .columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 40px }
+    .tech-group + .tech-group { margin-top: 28px }
+    .tech-group h3 { font-size: 17px }
+    .tech-group p { margin-top: 8px }
+    .project a, .contact { margin-top: 10px }
+    .site-footer { margin-top: 0; justify-content: space-between }
+    @media (max-width: 1000px) {
+      .section-head { grid-template-columns: 1fr; gap: 24px }
+      .section-head h2 span { display: inline; margin-right: 4px; vertical-align: middle }
+    }
+    @media (max-width: 700px) {
+      .intro .eyebrow { font-size: 11px; letter-spacing: .08em }
+      .intro h1 span { display: inline }
+      .role { margin-top: 10px; font-size: 18px }
+      .description { font-size: 15px; margin: 16px auto }
+      .meta { flex-direction: column; gap: 2px }
+      .download { margin-top: 22px }
+      .section-content { font-size: 15px }
+      .columns { grid-template-columns: 1fr; gap: 22px }
+      .tech-group + .tech-group { margin-top: 22px }
+      .work { display: block }
+      .work h3 { font-size: 18px; text-wrap: pretty }
+      .contact { gap: 0 18px }
+      .site-footer { gap: 8px }
     }
   </style>
 </head>
 <body>
-  <header class="top"><div class="container top-inner">
-    <a class="brand" href="/" aria-label="BRVSK home">BRVSK<span>.</span></a>
-    <nav aria-label="Main navigation"><a href="#experience">Experience</a><a href="#technology">Technology</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
-  </div></header>
-  <div class="container">
-    <div class="hero" id="top">
-      <div class="label">Backend developer / personal website</div>
-      <h1>Kacper Barwiński</h1>
-      <p class="role">Backend Developer</p>
+  <header class="site-header wrap">
+    <a class="brand" href="/" aria-label="BRVSK home"><svg viewBox="0 0 134 35" aria-hidden="true"><use href="/assets/icons.svg#brand"/></svg></a>
+    <button class="menu-button" aria-expanded="false" aria-controls="navigation" aria-label="Main menu">
+      <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#menu"/></svg><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#close"/></svg>
+    </button>
+    <nav id="navigation" aria-label="Main navigation"><a href="#experience">Experience</a><a href="#technology">Technology</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+    <button class="theme" type="button" role="switch" aria-checked="false" aria-label="Dark theme">
+      <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#sun"/></svg><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#moon"/></svg>
+    </button>
+  </header>
+  <div class="wrap">
+    <div class="intro" id="top">
+      <div class="eyebrow">Backend developer / personal website</div>
+      <h1>Kacper <span>Barwiński</span></h1>
+      <p class="role location">Backend Developer</p>
       <p class="description">I build and maintain backend services in Kotlin and Java, working across cloud infrastructure, asynchronous integrations and production systems. I enjoy turning complex requirements into reliable, observable software.</p>
       <div class="meta"><span>Based in <b>Kraków, Poland</b></span><span>Focus: <b>Backend / Cloud</b></span><span>Website: <b>brvsk.pl</b></span></div>
-      <a class="download" href="/assets/Kacper-Barwinski-CV.pdf" download>Download CV (PDF) ↓</a>
+      <a class="download button" href="/assets/Kacper-Barwinski-CV.pdf" download>Download CV (PDF) ↓</a>
     </div>
     <main>
       <section class="section-head" id="experience">
-        <h2>01 / Experience</h2>
+        <h2><span class="eyebrow">01 /</span> Experience</h2>
         <div class="section-content">
           <article class="entry"><div class="work"><div><h3>Backend Developer · TUI Group</h3><div class="detail">Backend systems development</div></div><div class="when">Oct 2024 — Present</div></div><ul><li>Develop and maintain backend services using Kotlin and Quarkus.</li><li>Work with AWS infrastructure and asynchronous communication between services.</li><li>Monitor production systems, investigate failures and improve service reliability.</li><li>Collaborate on deployments and infrastructure changes managed with Terraform.</li></ul></article>
           <article class="entry"><div class="work"><div><h3>Automation Systems Developer · InPro engineering</h3><div class="detail">Industrial automation</div></div><div class="when">Oct 2022 — Dec 2023</div></div><p>Programmed PLCs and HMI panels, prepared technical documentation, and supported system commissioning and service.</p></article>
         </div>
       </section>
       <section class="section-head" id="technology">
-        <h2>02 / Technology</h2>
+        <h2><span class="eyebrow">02 /</span> Technology</h2>
         <div class="section-content columns">
           <div><div class="tech-group"><h3>Backend</h3><p>Kotlin · Java · Quarkus · Spring Boot · REST APIs</p></div><div class="tech-group"><h3>Data</h3><p>PostgreSQL · DynamoDB · Hibernate · SQL · NoSQL</p></div></div>
           <div><div class="tech-group"><h3>Cloud &amp; DevOps</h3><p>AWS · Terraform · Docker · CI/CD</p></div><div class="tech-group"><h3>Messaging &amp; Observability</h3><p>SQS · SNS · CloudWatch · Datadog</p></div></div>
         </div>
       </section>
       <section class="section-head" id="projects">
-        <h2>03 / Selected projects</h2>
+        <h2><span class="eyebrow">03 /</span> Selected projects</h2>
         <div class="section-content">
-          <article class="project"><h3>ZenithActive</h3><p>A fitness facility management platform with class enrollment, reviews, QR and PDF generation, notifications, loyalty features and AWS S3 integration.</p><a href="https://github.com/Shanzeee/ZenithActive" target="_blank" rel="noreferrer">View on GitHub ↗</a></article>
-          <article class="project"><h3>RaspHousemate</h3><p>A smart apartment management system built around Raspberry Pi, including environmental control, security features and message-based notifications.</p><a href="https://github.com/Shanzeee/RaspHousemate" target="_blank" rel="noreferrer">View on GitHub ↗</a></article>
+          <article class="project"><h3>ZenithActive</h3><p>A fitness facility management platform with class enrollment, reviews, QR and PDF generation, notifications, loyalty features and AWS S3 integration.</p><a class="text-link" href="https://github.com/Shanzeee/ZenithActive" target="_blank" rel="noreferrer">View on GitHub ↗</a></article>
+          <article class="project"><h3>RaspHousemate</h3><p>A smart apartment management system built around Raspberry Pi, including environmental control, security features and message-based notifications.</p><a class="text-link" href="https://github.com/Shanzeee/RaspHousemate" target="_blank" rel="noreferrer">View on GitHub ↗</a></article>
         </div>
       </section>
       <section class="section-head" id="education">
-        <h2>04 / Education</h2>
+        <h2><span class="eyebrow">04 /</span> Education</h2>
         <div class="section-content"><article class="entry"><div class="work"><div><h3>Technical Informatics · AGH University of Krakow</h3><div class="detail">Degree studies</div></div><div class="when">2023 — Present</div></div></article><article class="entry"><div class="work"><div><h3>Automation and Robotics · AGH University of Krakow</h3><div class="detail">Engineering degree</div></div><div class="when">2019 — 2023</div></div></article></div>
       </section>
       <section class="section-head" id="contact">
-        <h2>05 / Contact</h2>
-        <div class="section-content"><h3>Let’s get in touch</h3><p>For professional opportunities, collaboration or a conversation about backend engineering.</p><div class="contact"><a href="mailto:kbarwinski00@gmail.com">kbarwinski00@gmail.com</a><a href="https://github.com/Shanzeee" target="_blank" rel="noreferrer">GitHub</a></div></div>
+        <h2><span class="eyebrow">05 /</span> Contact</h2>
+        <div class="section-content"><h3>Let’s get in touch</h3><p>For professional opportunities, collaboration or a conversation about backend engineering.</p><div class="contact"><a class="text-link" href="mailto:kbarwinski00@gmail.com">kbarwinski00@gmail.com</a><a class="text-link" href="https://github.com/Shanzeee" target="_blank" rel="noreferrer">GitHub</a></div></div>
       </section>
     </main>
   </div>
-  <footer><div class="container"><span>© <span id="year">2026</span> Kacper Barwiński</span><a href="/">← Back to BRVSK</a></div></footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+  <footer><div class="site-footer wrap"><span>© <span id="year" data-year>2026</span> Kacper Barwiński</span><a href="/">← Back to BRVSK</a></div></footer>
 </body>
 </html>
