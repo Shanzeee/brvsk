@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt z Kacprem Barwińskim – opisz swój projekt | BRVSK</title>
+  <meta name="description" content="Opowiedz mi o potrzebach Twojej firmy. Wyślij zapytanie o aplikację webową, stronę internetową lub SEO albo napisz do mnie bezpośrednio.">
+  <link rel="canonical" href="https://brvsk.pl/kontakt/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="BRVSK">
+  <meta property="og:title" content="Kontakt z Kacprem Barwińskim – opisz swój projekt | BRVSK">
+  <meta property="og:description" content="Opowiedz mi o potrzebach Twojej firmy. Wyślij zapytanie o aplikację webową, stronę internetową lub SEO albo napisz do mnie bezpośrednio.">
+  <meta property="og:url" content="https://brvsk.pl/kontakt/">
+  <meta property="og:image" content="https://brvsk.pl/assets/brvsk.png">
+  <meta property="og:image:alt" content="BRVSK – aplikacje webowe i strony internetowe dla firm. Kacper Barwiński.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      if (localStorage.getItem('brvsk-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/site.js" defer></script>
+  <script src="/assets/contact.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="site-header wrap">
+    <a class="brand" href="/" aria-label="BRVSK – strona główna"><svg viewBox="0 0 134 35" aria-hidden="true"><use href="/assets/icons.svg#brand"/></svg></a>
+    <button class="menu-button" aria-expanded="false" aria-controls="navigation" aria-label="Menu główne">
+      <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#menu"/></svg><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#close"/></svg>
+    </button>
+    <nav id="navigation" aria-label="Nawigacja główna">
+      <a href="/oferta/">Oferta</a>
+      <a href="/#projekty">Projekty</a>
+      <a href="/#o-mnie">O mnie</a>
+      <a href="/kontakt/" aria-current="page">Kontakt</a>
+    </nav>
+    <button class="theme" type="button" role="switch" aria-checked="false" aria-label="Ciemny motyw">
+      <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#sun"/></svg><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#moon"/></svg>
+    </button>
+  </header>
+  <main class="wrap" id="tresc">
+    <nav class="crumbs" aria-label="Ścieżka nawigacji">
+      <a href="/">Strona główna</a><span aria-hidden="true">/</span><span aria-current="page">Kontakt</span>
+    </nav>
+    <header class="sub-intro">
+      <p class="eyebrow">Kontakt</p>
+      <h1>Porozmawiajmy o projekcie</h1>
+      <p>Opisz swój pomysł lub napisz, aby umówić się na rozmowę.</p>
+    </header>
+
+    <div class="contact-grid">
+      <form id="contact-form" method="post" action="/api/contact">
+        <div>
+          <label for="message">Wiadomość</label>
+          <textarea id="message" name="message" rows="5" maxlength="5000" aria-describedby="message-error" placeholder="Potrzebuję strony dla mojej firmy. Czy możemy porozmawiać w tym tygodniu?" required></textarea>
+          <p class="error" id="message-error" hidden></p>
+        </div>
+        <div>
+          <label for="email">Twój e-mail</label>
+          <input id="email" name="email" type="email" maxlength="254" autocomplete="email" aria-describedby="email-error" required>
+          <p class="error" id="email-error" hidden></p>
+        </div>
+        <div class="trap" aria-hidden="true">
+          <label for="website">Pozostaw puste</label>
+          <input id="website" name="website" tabindex="-1" autocomplete="off">
+        </div>
+        <div class="privacy">
+          <label for="privacy">
+            <input id="privacy" name="privacy" type="checkbox" required aria-describedby="privacy-error">
+            <span>Znam zasady przetwarzania danych. Mój adres e-mail posłuży do odpowiedzi i dalszego kontaktu w tej sprawie.</span>
+          </label>
+          <p class="error" id="privacy-error" hidden></p>
+          <details>
+            <summary>Zasady przetwarzania danych</summary>
+            <p>Administratorem danych jest Kacper Barwiński (BRVSK, Kraków). W sprawach związanych z prywatnością napisz na <a href="mailto:contact@brvsk.pl">contact@brvsk.pl</a>.</p>
+            <p>Twój adres e-mail i treść wiadomości wykorzystam do odpowiedzi i dalszej korespondencji w tej sprawie. Podanie danych jest dobrowolne, ale konieczne do wysłania zapytania przez formularz.</p>
+            <p>Jeśli prosisz o podjęcie działań przed zawarciem z Tobą umowy, np. przygotowanie wyceny, podstawą jest art. 6 ust. 1 lit. b RODO. W pozostałych przypadkach podstawą jest mój prawnie uzasadniony interes w prowadzeniu korespondencji (art. 6 ust. 1 lit. f RODO). Na tej samej podstawie wykorzystuję adres IP do ochrony formularza przed spamem.</p>
+            <p>Korespondencję przechowuję do zakończenia sprawy, a adres IP wykorzystuję do ograniczenia liczby prób wysyłki. Dostęp do danych mogą mieć dostawcy hostingu, usług wysyłki wiadomości i poczty elektronicznej.</p>
+            <p>Jeśli dane trafiają poza Europejski Obszar Gospodarczy, podstawą przekazania jest decyzja Komisji Europejskiej o odpowiednim poziomie ochrony lub standardowe klauzule umowne. Informacje o zabezpieczeniach i ich kopię możesz uzyskać, pisząc do mnie.</p>
+            <p>Masz prawo dostępu do danych i ich sprostowania, a w przypadkach przewidzianych w RODO również do ich usunięcia, ograniczenia przetwarzania i przenoszenia. Możesz złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych.</p>
+            <p><strong>Prawo do sprzeciwu.</strong> Z przyczyn związanych z Twoją szczególną sytuacją możesz w każdej chwili sprzeciwić się przetwarzaniu danych na podstawie mojego prawnie uzasadnionego interesu.</p>
+          </details>
+        </div>
+        <div class="actions">
+          <button type="submit" class="button" disabled><span>Wyślij wiadomość</span> <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg></button>
+        </div>
+        <noscript>Formularz wymaga JavaScriptu. Możesz napisać bezpośrednio na contact@brvsk.pl.</noscript>
+        <p role="status" id="form-status"></p>
+      </form>
+      <aside class="direct">
+        <p class="eyebrow">Kontakt bezpośredni</p>
+        <h2>Kacper Barwiński</h2>
+        <a id="direct-email" href="mailto:contact@brvsk.pl">contact@brvsk.pl</a>
+        <button type="button" class="text-link copy" id="copy-email"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#copy"/></svg> Kopiuj adres</button>
+        <p role="status" id="email-status"></p>
+        <p>Kraków i okolice<br>Zdalnie cała Polska</p>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer wrap">
+    <a class="brand" href="/" aria-label="BRVSK – strona główna"><svg viewBox="0 0 134 35" aria-hidden="true"><use href="/assets/icons.svg#brand"/></svg></a>
+    <nav aria-label="Usługi i kontakt">
+      <a href="/oferta/#aplikacje">Aplikacje webowe</a>
+      <a href="/oferta/#strony">Strony internetowe</a>
+      <a href="/oferta/#seo">SEO</a>
+      <a href="/kontakt/">Kontakt</a>
+    </nav>
+    <div class="legal"><span>© <span data-year>2026</span> Kacper Barwiński</span><a href="/cv" lang="en">CV</a></div>
+  </footer>
+</body>
+</html>

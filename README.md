@@ -1,10 +1,7 @@
 # brvsk.pl
 
-Personal website and online CV for Kacper Barwiński.
+Cloudflare Workers serves the portfolio, CV and contact form. The production branch is main. Pushes to this branch trigger Cloudflare Workers Builds.
 
-The site is intentionally lightweight and built as a single static HTML file, ready to deploy to Cloudflare Pages or any static hosting provider.
+Run `node --test worker.test.mjs` and `npx wrangler@4 deploy --dry-run` to check a change locally. Wrangler runs `node build.mjs` to collect public files in .public. Only those files are served. Use `npx wrangler@4 dev` for local preview.
 
-## Local preview
-
-Open `index.html` in a browser or serve the directory with any local HTTP server.
-
+The production contact endpoint requires a Workers Secrets Store binding configured in wrangler.jsonc. Keep the Resend key outside Git. Tests simulate delivery without sending any email.

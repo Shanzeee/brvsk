@@ -1,0 +1,26 @@
+{
+  "name": "brvskpl",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-01-01",
+  "build": { "command": "node build.mjs" },
+  "routes": [
+    { "pattern": "brvsk.pl", "custom_domain": true },
+    { "pattern": "www.brvsk.pl", "custom_domain": true }
+  ],
+  "assets": {
+    "binding": "ASSETS",
+    "directory": "./.public",
+    "html_handling": "force-trailing-slash",
+    "run_worker_first": true
+  },
+  "secrets_store_secrets": [
+    {
+      "binding": "BRVSK_RESEND_KEY",
+      "store_id": "4e53ec5a93c2458fb34227f30dad4751",
+      "secret_name": "BRVSK_RESEND_API_KEY"
+    }
+  ],
+  "ratelimits": [
+    { "name": "CONTACT_LIMIT", "namespace_id": "417301", "simple": { "limit": 4, "period": 60 } }
+  ]
+}

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" lang="pl" role="img" aria-labelledby="title description" font-family="Arial, sans-serif" fill="#f9fbff">
+  <title id="title">RaspHousemate</title>
+  <desc id="description">Panel mieszkania. Temperatura ustawiona na 22 stopnie Celsjusza, wilgotność 46 procent, klimatyzacja włączona.</desc>
+  <rect width="640" height="400" fill="#dbe4f3"/>
+  <rect x="44" y="44" width="552" height="380" rx="20" fill="#171c26"/>
+  <path fill="#78a8ff" fill-rule="evenodd" d="M77 81q0-2 2-3.5l13-10q2-1.6 4 0l13 10q2 1.5 2 3.5v13q0 5-5 5H82q-5 0-5-5Zm10 3v1a7 7 0 1 0 14 0v-1a7 7 0 1 0-14 0"/>
+  <text x="123" y="92" font-size="26" font-weight="700" letter-spacing="-1.2">RaspHousemate</text>
+  <g stroke="#e9eef8" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3" fill="none">
+    <path d="M491 71q8 0 8 10c0 3 1 5 3 7q1 2-2 2h-18q-3 0-2-2 3-3 3-7 0-10 8-10Zm-3 23q3 4 6 0"/>
+    <path d="M540 77h4m8 0h11m-23 13h11m8 0h4"/>
+    <circle cx="548" cy="77" r="4"/>
+    <circle cx="555" cy="90" r="4"/>
+  </g>
+  <circle cx="499" cy="74" r="5.5" fill="#78a8ff" stroke="#171c26" stroke-width="2.5"/>
+  <path d="M44 120h552" stroke="#303746" stroke-width="1.5"/>
+
+  <g transform="translate(196 258)" text-anchor="middle">
+    <g fill="none" stroke-linecap="round" stroke-width="13">
+      <path stroke="#353e51" d="M-75 75a106 106 0 1 1 150 0"/>
+      <path stroke="#6199ff" d="M-75 75a106 106 0 1 1 169-124"/>
+    </g>
+    <path d="M-63 63a89 89 0 1 1 126 0" fill="none" stroke="#68778f" stroke-width="7" stroke-dasharray="1.6 8.86"/>
+    <circle cx="94" cy="-49" r="13" fill="#fff" stroke="#6199ff" stroke-width="4"/>
+    <text y="-25" fill="#c6d1e4" font-size="17">Temperatura</text>
+    <text x="-14" y="35" font-size="64" font-weight="700" letter-spacing="-1">22</text>
+    <text x="39" y="7" font-size="25" font-weight="700" letter-spacing="-1">°C</text>
+    <g fill="#303849">
+      <circle cx="-28" cy="85" r="21"/>
+      <circle cx="28" cy="85" r="21"/>
+    </g>
+    <path d="M-35 85h14m42 0h14m-7-7v14" fill="none" stroke="#f9fbff" stroke-linecap="round" stroke-width="2.6"/>
+  </g>
+
+  <g fill="#252c3b">
+    <rect x="342" y="152" width="222" height="99" rx="16"/>
+    <rect x="342" y="267" width="222" height="99" rx="16"/>
+  </g>
+  <g fill="none" stroke="#8ab6ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.3">
+    <path d="M385 183c-4 6-13 15-13 22a13 13 0 0 0 26 0c0-7-9-16-13-22Zm-7 23q.7 5 6 6"/>
+    <g transform="translate(385 316)">
+      <path id="blade" d="M-3.5-3c-6-10 1-15 8-14 5 1 6 5 2 8q-4 2-4 6"/>
+      <use href="#blade" transform="rotate(90)"/>
+      <use href="#blade" transform="rotate(180)"/>
+      <use href="#blade" transform="rotate(270)"/>
+      <circle r="4.3" fill="#252c3b"/>
+    </g>
+  </g>
+  <g fill="#c6d1e4" font-size="18">
+    <text x="420" y="193">Wilgotność</text>
+    <text x="420" y="308">Klimatyzacja</text>
+  </g>
+  <text x="420" y="226" font-size="30" font-weight="700" letter-spacing="-1">46%</text>
+  <text x="420" y="339" font-size="23" font-weight="700" letter-spacing="-.6">Włączona</text>
+</svg>

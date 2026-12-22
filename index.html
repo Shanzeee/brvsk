@@ -1,100 +1,168 @@
 <!doctype html>
-<html lang="en">
+<html lang="pl">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0c1212">
-  <meta name="description" content="Kacper Barwiński — Backend Developer working with Kotlin, Java, AWS and Terraform.">
+  <title>Aplikacje webowe i strony internetowe dla firm z Krakowa i całej Polski | BRVSK</title>
+  <meta name="description" content="Tworzę aplikacje do rezerwacji i obsługi zleceń, strony internetowe dla firm i pomagam w SEO. Kacper Barwiński, Kraków i zdalnie cała Polska.">
+  <link rel="canonical" href="https://brvsk.pl/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Kacper Barwiński — Backend Developer">
-  <meta property="og:description" content="Backend developer working with Kotlin, Java, AWS and Terraform.">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="BRVSK">
+  <meta property="og:title" content="Aplikacje webowe i strony internetowe dla firm z Krakowa i całej Polski | BRVSK">
+  <meta property="og:description" content="Tworzę aplikacje do rezerwacji i obsługi zleceń, strony internetowe dla firm i pomagam w SEO. Kacper Barwiński, Kraków i zdalnie cała Polska.">
   <meta property="og:url" content="https://brvsk.pl/">
-  <meta property="og:image" content="https://brvsk.pl/assets/og-image.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="assets/brvsk-icon-a.svg" type="image/svg+xml">
-  <title>Kacper Barwiński — Backend Developer | BRVSK</title>
-  <style>
-    :root{--bg:#0c1212;--surface:#121a19;--ink:#ebf1ed;--soft:#b8c3bd;--muted:#8b9a94;--border:#283633;--accent:#a3e78d}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;position:relative}.scroll-progress{position:fixed;inset:0 auto auto 0;width:0;height:2px;background:var(--accent);z-index:30;box-shadow:0 0 12px rgba(163,231,141,.45)}
-    body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:linear-gradient(rgba(163,231,141,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(163,231,141,.028) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,black,transparent 78%)}
-    a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
-    .container{max-width:1040px;margin:0 auto;padding:0 32px}.top{border-bottom:1px solid var(--border);background:rgba(12,18,18,.82);backdrop-filter:blur(14px);position:sticky;top:0;z-index:10}.top-inner{min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:inline-flex;align-items:center;color:var(--ink)}.brand img{display:block;width:126px;height:auto;transition:transform .25s ease,filter .25s ease}.brand:hover img{transform:translateY(-2px);filter:drop-shadow(0 6px 12px rgba(163,231,141,.16))}
-    nav{display:flex;gap:27px;color:var(--soft);font-size:13px}nav a{white-space:nowrap;position:relative}nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-7px;height:1px;background:var(--accent);transition:right .2s ease}nav a:hover::after,nav a.active::after{right:0}nav a.active{color:var(--ink)}.hero{padding:100px 0 80px;border-bottom:1px solid var(--border);position:relative}.label{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:12px;letter-spacing:.07em;color:var(--accent);text-transform:uppercase}.cursor{display:inline-block;width:7px;height:1.05em;background:var(--accent);margin-left:5px;vertical-align:-2px;animation:blink 1s steps(1,end) infinite}@keyframes blink{50%{opacity:0}}
-    h1{font-size:clamp(44px,6vw,74px);line-height:1.06;letter-spacing:-.065em;font-weight:730;margin:20px 0 13px}.role{font-size:clamp(20px,2.5vw,27px);color:var(--soft);letter-spacing:-.03em;margin:0}.description{font-size:16px;color:var(--soft);max-width:680px;line-height:1.85;margin:28px 0 26px}.meta{display:flex;flex-wrap:wrap;gap:14px 26px;font-size:13px;color:var(--muted)}.meta b{color:var(--ink);font-weight:500}.status{display:inline-flex;align-items:center;gap:9px;margin-top:23px;padding:8px 11px;border:1px solid var(--border);border-radius:999px;background:rgba(18,26,25,.6);font:11px ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--soft)}.status-dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(163,231,141,.09)}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}.button{display:inline-flex;align-items:center;gap:9px;padding:11px 16px;border:1px solid var(--accent);border-radius:8px;color:#0c1212;background:var(--accent);font-size:13px;font-weight:700;transition:transform .2s ease,box-shadow .2s ease}.button:hover{color:#0c1212;transform:translateY(-2px);box-shadow:0 9px 24px rgba(163,231,141,.15)}.button-secondary{color:var(--soft);background:transparent;border-color:var(--border)}.button-secondary:hover{color:var(--ink);border-color:var(--muted);box-shadow:none}
-    main section{padding:50px 0;border-bottom:1px solid var(--border)}.section-head{display:grid;grid-template-columns:230px 1fr;gap:28px}.section-head>h2{font-size:13px;font-weight:600;color:var(--accent);letter-spacing:.04em;margin:3px 0 0;text-transform:uppercase}.section-content h3{font-size:20px;font-weight:650;letter-spacing:-.035em;line-height:1.4;margin:0}.detail{font-size:13px;color:var(--muted);margin-top:5px}.section-content p{margin:14px 0 0;color:var(--soft);font-size:14px;line-height:1.8}
-    .entry+.entry{margin-top:34px;padding-top:34px;border-top:1px solid #23302e}.work{display:flex;justify-content:space-between;gap:14px}.when{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:12px;color:var(--muted);padding-top:3px;white-space:nowrap}ul{padding:0 0 0 19px;margin:17px 0 0;color:var(--soft);font-size:14px}li{margin:9px 0;padding-left:4px}li::marker{color:var(--accent)}
-    .columns{display:grid;grid-template-columns:1fr 1fr;gap:34px}.tech-group{margin:0 0 24px}.tech-group h3{font-size:13px;color:var(--muted);font-weight:500;margin-bottom:11px;letter-spacing:0}.tags{display:flex;flex-wrap:wrap;gap:7px}.tag{display:inline-flex;padding:6px 9px;border:1px solid var(--border);border-radius:6px;background:rgba(18,26,25,.72);color:var(--ink);font:12px ui-monospace,SFMono-Regular,Consolas,monospace}.projects-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.project{display:flex;flex-direction:column;min-height:230px;padding:24px;border:1px solid var(--border);border-radius:14px;background:linear-gradient(145deg,rgba(18,26,25,.92),rgba(12,18,18,.72));transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}.project:hover{transform:translateY(-4px);border-color:#3f5751;box-shadow:0 18px 40px rgba(0,0,0,.18)}.project::before{content:"0" counter(project);counter-increment:project;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--muted);font-size:11px;margin-bottom:26px}.projects-grid{counter-reset:project}.project h3{font-size:18px}.project p{flex:1}.project a,.contact a{color:var(--accent);font-size:13px}.contact{display:flex;flex-wrap:wrap;align-items:center;gap:12px 27px;margin-top:18px}.contact a{font-size:14px}.copy-email{appearance:none;border:0;background:none;padding:0;color:var(--accent);font:14px inherit;cursor:pointer}.copy-email:hover{color:var(--ink)}.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}.reveal.visible{opacity:1;transform:none}.toast{position:fixed;left:50%;bottom:28px;z-index:40;transform:translate(-50%,16px);padding:10px 14px;border:1px solid var(--border);border-radius:8px;background:#121a19;color:var(--ink);font:12px ui-monospace,SFMono-Regular,Consolas,monospace;opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease}.toast.show{opacity:1;transform:translate(-50%,0)}
-    footer{padding:30px 0 50px;font-size:12px;color:var(--muted)}footer .container{display:flex;justify-content:space-between}@media(max-width:730px){.container{padding:0 22px}.top-inner{min-height:72px}.brand img{width:108px}.top nav{gap:14px;font-size:12px}.top nav a:first-child,.top nav a:nth-child(2){display:none}.hero{padding:70px 0 65px}.section-head{grid-template-columns:1fr;gap:17px}main section{padding:37px 0}.columns,.projects-grid{grid-template-columns:1fr;gap:14px}.work{display:block}.when{display:block;padding:3px 0 0}.description{font-size:15px}.meta{gap:10px 20px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cursor{animation:none}.brand img,.project,.button,.reveal,.toast{transition:none}.reveal{opacity:1;transform:none}}
-  </style>
+  <meta property="og:image" content="https://brvsk.pl/assets/brvsk.png">
+  <meta property="og:image:alt" content="BRVSK – aplikacje webowe i strony internetowe dla firm. Kacper Barwiński.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      if (localStorage.getItem('brvsk-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/site.js" defer></script>
 </head>
 <body>
-  <div class="scroll-progress" aria-hidden="true"></div>
-  <header class="top"><div class="container top-inner">
-    <a class="brand" href="#top" aria-label="BRVSK home"><img src="assets/brvsk-logo-a.svg" alt="BRVSK" width="126" height="29"></a>
-    <nav aria-label="Main navigation"><a href="#experience">Experience</a><a href="#technology">Technology</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
-  </div></header>
-  <div class="container">
-    <div class="hero" id="top">
-      <div class="label">&gt; backend developer / personal website<span class="cursor" aria-hidden="true"></span></div>
-      <h1>Kacper Barwiński</h1>
-      <p class="role">Backend Developer</p>
-      <p class="description">I build and maintain backend services in Kotlin and Java, working across cloud infrastructure, asynchronous integrations and production systems. I enjoy turning complex requirements into reliable, observable software.</p>
-      <div class="meta"><span>Based in <b>Kraków, Poland</b></span><span>Focus: <b>Backend / Cloud</b></span><span>Website: <b>brvsk.pl</b></span></div>
-      <div class="status"><span class="status-dot" aria-hidden="true"></span><span>system.status: building reliable backend services</span></div>
-      <div class="hero-actions"><a class="button" href="assets/Kacper-Barwinski-CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a><a class="button button-secondary" href="#projects">View projects</a></div>
-    </div>
-    <main>
-      <section class="section-head" id="experience">
-        <h2>01 / Experience</h2>
-        <div class="section-content">
-          <article class="entry"><div class="work"><div><h3>Backend Developer · TUI Group</h3><div class="detail">Backend systems development</div></div><div class="when">Oct 2024 — Present</div></div><ul><li>Develop and maintain backend services using Kotlin and Quarkus.</li><li>Work with AWS infrastructure and asynchronous communication between services.</li><li>Monitor production systems, investigate failures and improve service reliability.</li><li>Collaborate on deployments and infrastructure changes managed with Terraform.</li></ul></article>
-          <article class="entry"><div class="work"><div><h3>Automation Systems Developer · InPro engineering</h3><div class="detail">Industrial automation</div></div><div class="when">Oct 2022 — Dec 2023</div></div><p>Programmed PLCs and HMI panels, prepared technical documentation, and supported system commissioning and service.</p></article>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="site-header wrap">
+    <a class="brand" href="/" aria-label="BRVSK – strona główna"><svg viewBox="0 0 134 35" aria-hidden="true"><use href="/assets/icons.svg#brand"/></svg></a>
+    <button class="menu-button" aria-expanded="false" aria-controls="navigation" aria-label="Menu główne">
+      <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#menu"/></svg><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#close"/></svg>
+    </button>
+    <nav id="navigation" aria-label="Nawigacja główna">
+      <a href="/oferta/">Oferta</a>
+      <a href="/#projekty">Projekty</a>
+      <a href="/#o-mnie">O mnie</a>
+      <a href="/kontakt/">Kontakt</a>
+    </nav>
+    <button class="theme" type="button" role="switch" aria-checked="false" aria-label="Ciemny motyw">
+      <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#sun"/></svg><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#moon"/></svg>
+    </button>
+  </header>
+  <main class="wrap" id="tresc">
+    <section class="intro" aria-labelledby="headline">
+      <p class="eyebrow">Kacper Barwiński · BRVSK</p>
+      <h1 id="headline">Tworzę <span>aplikacje webowe</span> <br>i strony&nbsp;internetowe dla&nbsp;firm.</h1>
+      <p class="location"><strong>Kraków i okolice</strong>, zdalnie cała Polska.</p>
+      <div class="actions">
+        <a class="button" href="/kontakt/">Porozmawiajmy o projekcie <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg></a>
+        <a class="text-link" href="/#projekty">Zobacz projekty <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg></a>
+      </div>
+    </section>
+
+    <nav class="showcase" aria-label="Podglądy projektów">
+      <a class="preview preview-insurance" href="#planeta" aria-label="Planeta Ubezpieczeń – zobacz projekt w trakcie prac z danymi demonstracyjnymi">
+        <picture>
+          <source media="(max-width: 600px)" srcset="/assets/planeta-mobile.png" width="780" height="1800">
+          <img src="/assets/planeta.png" width="1344" height="840" fetchpriority="high" alt="">
+        </picture>
+      </a>
+      <a class="preview preview-home" href="#rasphousemate" aria-label="RaspHousemate – zobacz opis i wizualizację panelu mieszkania"></a>
+      <a class="preview preview-calendar" href="/oferta/#aplikacje" aria-label="Grafik wizyt – zobacz ofertę aplikacji webowych">
+        <img src="/assets/grafik.svg" width="552" height="356" alt="">
+      </a>
+    </nav>
+
+    <nav class="services" aria-label="Oferta w skrócie">
+      <a href="/oferta/#aplikacje">
+        <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#apps"/></svg>
+        <span><strong>Aplikacje webowe</strong>Rezerwacje, zlecenia i&nbsp;dane w&nbsp;jednym miejscu.</span>
+      </a>
+      <a href="/oferta/#strony">
+        <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#screen"/></svg>
+        <span><strong>Strony internetowe</strong>Twoja oferta i łatwy kontakt z klientem.</span>
+      </a>
+      <a href="/oferta/#seo">
+        <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#search"/></svg>
+        <span><strong>SEO</strong>Pomagam klientom znaleźć Twoją firmę w Google.</span>
+      </a>
+    </nav>
+
+    <section id="projekty" class="section">
+      <p class="eyebrow">Wybrane projekty</p>
+      <h2>Zobacz, co tworzę</h2>
+      <article id="planeta" class="featured-project">
+        <a class="screenshot" href="/assets/planeta.png" aria-label="Powiększ zrzut ekranu aplikacji Planeta Ubezpieczeń">
+          <img src="/assets/planeta.png" width="1344" height="840" alt="Lista polis z aktywnym filtrem Wygasają wkrótce i przykładowymi danymi.">
+          <span><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#search"/></svg> Powiększ</span>
+        </a>
+        <div>
+          <h3>Planeta Ubezpieczeń</h3>
+          <p class="caption">Projekt w trakcie prac · Dane demonstracyjne</p>
+          <p>Tworzę panel, w którym agent ubezpieczeniowy jednym kliknięciem wyświetla polisy wygasające w ciągu 30 dni. Od razu wie, z kim porozmawiać o przedłużeniu ochrony.</p>
+          <a class="text-link" href="/kontakt/">Porozmawiajmy o podobnej aplikacji <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg></a>
         </div>
-      </section>
-      <section class="section-head" id="technology">
-        <h2>02 / Technology</h2>
-        <div class="section-content columns">
-          <div><div class="tech-group"><h3>Backend</h3><div class="tags"><span class="tag">Kotlin</span><span class="tag">Java</span><span class="tag">Quarkus</span><span class="tag">Spring Boot</span><span class="tag">REST APIs</span></div></div><div class="tech-group"><h3>Data</h3><div class="tags"><span class="tag">PostgreSQL</span><span class="tag">DynamoDB</span><span class="tag">Hibernate</span><span class="tag">SQL</span><span class="tag">NoSQL</span></div></div></div>
-          <div><div class="tech-group"><h3>Cloud &amp; DevOps</h3><div class="tags"><span class="tag">AWS</span><span class="tag">Terraform</span><span class="tag">Docker</span><span class="tag">CI/CD</span></div></div><div class="tech-group"><h3>Messaging &amp; Observability</h3><div class="tags"><span class="tag">SQS</span><span class="tag">SNS</span><span class="tag">CloudWatch</span><span class="tag">Datadog</span></div></div></div>
-        </div>
-      </section>
-      <section class="section-head" id="projects">
-        <h2>03 / Selected projects</h2>
-        <div class="section-content projects-grid">
-          <article class="project"><h3>ZenithActive</h3><p>A fitness facility management platform with class enrollment, reviews, QR and PDF generation, notifications, loyalty features and AWS S3 integration.</p><a href="https://github.com/Shanzeee/ZenithActive" target="_blank" rel="noreferrer">View on GitHub ↗</a></article>
-          <article class="project"><h3>RaspHousemate</h3><p>A smart apartment management system built around Raspberry Pi, including environmental control, security features and message-based notifications.</p><a href="https://github.com/Shanzeee/RaspHousemate" target="_blank" rel="noreferrer">View on GitHub ↗</a></article>
-        </div>
-      </section>
-      <section class="section-head" id="education">
-        <h2>04 / Education</h2>
-        <div class="section-content"><article class="entry"><div class="work"><div><h3>Technical Informatics · AGH University of Krakow</h3><div class="detail">Degree studies</div></div><div class="when">2023 — Present</div></div></article><article class="entry"><div class="work"><div><h3>Automation and Robotics · AGH University of Krakow</h3><div class="detail">Engineering degree</div></div><div class="when">2019 — 2023</div></div></article></div>
-      </section>
-      <section class="section-head" id="contact">
-        <h2>05 / Contact</h2>
-        <div class="section-content"><h3>Let’s get in touch</h3><p>For professional opportunities, collaboration or a conversation about backend engineering.</p><div class="contact"><button class="copy-email" type="button" data-email="kbarwinski00@gmail.com">Copy email</button><a href="mailto:kbarwinski00@gmail.com">Open mail</a><a href="https://github.com/Shanzeee" target="_blank" rel="noreferrer">GitHub</a></div></div>
-      </section>
-    </main>
-  </div>
-  <footer><div class="container"><span>© 2026 Kacper Barwiński</span><span>brvsk.pl</span></div></footer>
-  <div class="toast" role="status" aria-live="polite"></div>
-  <script>
-    const progress = document.querySelector('.scroll-progress');
-    const toast = document.querySelector('.toast');
-    const showToast = message => { toast.textContent = message; toast.classList.add('show'); clearTimeout(showToast.timer); showToast.timer = setTimeout(() => toast.classList.remove('show'), 1800); };
-    const updateProgress = () => { const max = document.documentElement.scrollHeight - innerHeight; progress.style.width = `${max > 0 ? scrollY / max * 100 : 0}%`; };
-    addEventListener('scroll', updateProgress, {passive:true}); updateProgress();
+      </article>
+      <dialog id="screen-viewer" aria-label="Planeta Ubezpieczeń – podgląd aplikacji">
+        <form method="dialog">
+          <span>Planeta Ubezpieczeń · Dane demonstracyjne</span>
+          <button aria-label="Zamknij podgląd" autofocus><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#close"/></svg></button>
+        </form>
+        <picture>
+          <source media="(max-width: 700px)" srcset="/assets/planeta-mobile.png" width="780" height="1800">
+          <img src="/assets/planeta.png" width="1344" height="840" alt="Lista polis z filtrem Wygasają wkrótce i terminami końca ochrony.">
+        </picture>
+      </dialog>
+      <div class="portfolio">
+        <article class="project">
+          <img src="/assets/zenith.svg" alt="Wizualizacja grafiku klubu fitness z wyborem dnia i zapisami na zajęcia." width="640" height="400" loading="lazy">
+          <div class="project-name">
+            <h3>ZenithActive</h3>
+            <a class="text-link" href="https://github.com/Shanzeee/ZenithActive">Zobacz na GitHubie <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#external"/></svg></a>
+          </div>
+          <p>Instruktor układa grafik zajęć, a klubowicze wybierają termin i zapisują się. Obsługa klubu może sprawdzić listę uczestników.</p>
+          <p class="caption">Projekt własny · Wizualizacja interfejsu</p>
+        </article>
+        <article class="project" id="rasphousemate">
+          <img src="/assets/housemate.svg" alt="Wizualizacja panelu mieszkania z temperaturą, wilgotnością i stanem klimatyzacji." width="640" height="400" loading="lazy">
+          <div class="project-name">
+            <h3>RaspHousemate</h3>
+            <a class="text-link" href="https://github.com/Shanzeee/RaspHousemate">Zobacz na GitHubie <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#external"/></svg></a>
+          </div>
+          <p>W jednym panelu sprawdzisz temperaturę i wilgotność w mieszkaniu oraz włączysz klimatyzację. Gdy uruchomi się alarm, dostaniesz e-mail.</p>
+          <p class="caption">Projekt własny · Wizualizacja interfejsu</p>
+        </article>
+      </div>
+    </section>
 
-    const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => { if(entry.isIntersecting){ entry.target.classList.add('visible'); revealObserver.unobserve(entry.target); } }), {threshold:.12});
-    document.querySelectorAll('main section').forEach(section => { section.classList.add('reveal'); revealObserver.observe(section); });
+    <section class="section process">
+      <p class="eyebrow">Współpraca</p>
+      <h2>Jak wygląda współpraca?</h2>
+      <ol>
+        <li><h3>Opowiadasz o firmie</h3><p>Ustalamy, co chcesz usprawnić i kto będzie korzystać z rozwiązania.</p></li>
+        <li><h3>Ustalamy zakres i wycenę</h3><p>Przed rozpoczęciem prac poznasz koszt, termin i plan działania.</p></li>
+        <li><h3>Tworzę i wdrażam</h3><p>Sprawdzasz działającą wersję, omawiamy poprawki i uruchamiamy projekt.</p></li>
+      </ol>
+    </section>
 
-    const navLinks = [...document.querySelectorAll('nav a')];
-    const sectionObserver = new IntersectionObserver(entries => entries.forEach(entry => { if(entry.isIntersecting){ navLinks.forEach(link => link.classList.toggle('active', link.hash === `#${entry.target.id}`)); } }), {rootMargin:'-35% 0px -55%',threshold:0});
-    document.querySelectorAll('main section[id]').forEach(section => sectionObserver.observe(section));
-
-    document.querySelector('.copy-email').addEventListener('click', async event => { try { await navigator.clipboard.writeText(event.currentTarget.dataset.email); showToast('Email copied to clipboard'); } catch { location.href = `mailto:${event.currentTarget.dataset.email}`; } });
-
-    let typed = '';
-    addEventListener('keydown', event => { if(event.key.length !== 1) return; typed = (typed + event.key.toLowerCase()).slice(-5); if(typed === 'brvsk') showToast('> hello, world_'); });
-  </script>
+    <section id="o-mnie" class="section split">
+      <div>
+        <p class="eyebrow">O mnie</p>
+        <h2>Kacper Barwiński</h2>
+      </div>
+      <div>
+        <p>Na co dzień pracuję jako <strong><span lang="en">Backend Developer</span> w&nbsp;TUI Group</strong>. Specjalizuję się w&nbsp;integracji systemów i&nbsp;rozwiązaniach chmurowych AWS. Rozwijam usługi odpowiedzialne za wymianę danych między aplikacjami, monitoruję ich działanie i&nbsp;dbam o&nbsp;ich niezawodność.</p>
+        <p>W Krakowie prowadzę <strong>BRVSK</strong>, niezależne studio programistyczne. Dla małych firm projektuję i&nbsp;wdrażam dedykowane aplikacje webowe oraz strony internetowe. Łączę je z&nbsp;narzędziami, z&nbsp;których korzysta już Twoja firma, aby usprawnić obsługę zleceń, rezerwacji i&nbsp;zamówień.</p>
+        <p>Od analizy potrzeb po wdrożenie współpracujesz bezpośrednio ze mną.</p>
+        <a class="text-link" href="/kontakt/">Opowiedz mi o swoim pomyśle <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#arrow"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer wrap">
+    <a class="brand" href="/" aria-label="BRVSK – strona główna"><svg viewBox="0 0 134 35" aria-hidden="true"><use href="/assets/icons.svg#brand"/></svg></a>
+    <nav aria-label="Usługi i kontakt">
+      <a href="/oferta/#aplikacje">Aplikacje webowe</a>
+      <a href="/oferta/#strony">Strony internetowe</a>
+      <a href="/oferta/#seo">SEO</a>
+      <a href="/kontakt/">Kontakt</a>
+    </nav>
+    <div class="legal"><span>© <span data-year>2026</span> Kacper Barwiński</span><a href="/cv" lang="en">CV</a></div>
+  </footer>
 </body>
 </html>

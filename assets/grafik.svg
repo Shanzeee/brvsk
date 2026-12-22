@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="552" height="356" viewBox="0 0 552 356" font-family="Arial, sans-serif" fill="#141820">
+  <title>Przykładowy grafik wizyt</title>
+  <rect width="552" height="356" fill="white"/>
+  <rect width="178" height="356" fill="#eff3fc"/>
+  <g font-weight="700">
+    <text x="22" y="46" font-size="21">Rezerwacje</text>
+    <rect x="14" y="78" width="150" height="42" rx="8" fill="#dbe6ff"/>
+    <text x="28" y="104" fill="#1049eb" font-size="16">Grafik wizyt</text>
+    <text x="28" y="157" font-size="16">Klienci</text>
+    <text x="28" y="207" font-size="16">Usługi</text>
+    <text x="28" y="257" font-size="16">Ustawienia</text>
+    <text x="204" y="48" font-size="26" letter-spacing="-.9">Grafik wizyt</text>
+  </g>
+  <g fill="none" stroke="#1049eb" stroke-width="2.6" stroke-linecap="round">
+    <rect x="496" y="25" width="27" height="25" rx="5"/>
+    <path d="M497 33h25m-19-11v6m13-6v6"/>
+  </g>
+  <rect x="204" y="69" width="320" height="36" rx="7" stroke="#d7dfef" fill="white"/>
+  <path d="m225 82-5 5 5 5m278-10 5 5-5 5" stroke="#141820" stroke-width="2" fill="none"/>
+  <text x="364" y="92" text-anchor="middle" font-weight="600" font-size="15">Dzisiaj, 24 stycznia</text>
+  <g font-size="15" font-weight="bold" text-anchor="middle">
+    <text x="322" y="139">Anna</text><text x="457" y="139">Piotr</text>
+  </g>
+  <g stroke="#dce2ee" fill="none">
+    <rect x="255" y="151" width="270" height="180" rx="5"/>
+    <path d="M390 151v180M255 181h270m-270 30h270m-270 30h270m-270 30h270m-270 30h270"/>
+  </g>
+  <g font-size="14" fill="#434854">
+    <text x="204" y="171">09:00</text><text x="204" y="201">10:00</text>
+    <text x="204" y="231">11:00</text><text x="204" y="261">12:00</text>
+    <text x="204" y="291">13:00</text><text x="204" y="321">14:00</text>
+  </g>
+  <g fill="#1049eb">
+    <rect x="261" y="154" width="123" height="24" rx="5"/>
+    <rect x="396" y="184" width="123" height="24" rx="5"/>
+    <rect x="261" y="214" width="123" height="24" rx="5"/>
+    <rect x="396" y="274" width="123" height="24" rx="5"/>
+    <rect x="261" y="304" width="123" height="24" rx="5"/>
+  </g>
+  <g text-anchor="middle" font-size="13" fill="white" font-weight="700">
+    <text x="322" y="171">09:00 – 10:00</text><text x="457" y="201">10:00 – 11:00</text>
+    <text x="322" y="231">11:00 – 12:00</text><text x="457" y="291">13:00 – 14:00</text>
+    <text x="322" y="321">14:00 – 15:00</text>
+  </g>
+</svg>
